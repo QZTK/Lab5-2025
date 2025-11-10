@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Ejercicio de Laboratorio 5 PEyLW 2025 - CURZAS">
+    <meta name="author" content="Raúl Francisco Amelong">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Raúl Francisco Amelong</title>
+</head>
+<body>
+    <a id="top"></a>
+    <header id="inicio" class="sticky">
+        <h1>Raúl Francisco Amelong (Página personal)</h1>
+        <img src="img/LogoUNComa.png" alt="Logo Universidad Nacional del Comahue" class="giro">
+    </header>
+        <nav class="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li> 
+          <li><a href="acercade.html">Acerca de</a></li>
+          <li><a href="https://web.curza.uncoma.edu.ar">Página del CURZAS</a></li>
+        </ul>
+        </nav>
+    <h2>Tecnicatura Superior en Desarrollo de Aplicaciones Web</h2> 
+    <h3>Programación Estática y Laboratorio Web - 2025</h3>
+    <h4>Contacto</h4>
+    <form action="/Proximamente_Solo_En_Cines">
+        <label class="items" for="nombre">Nombre: (requerido)</label><br>
+        <input type="text" id="nombre" name="nombre" maxlength="20" required class="input-plain" data-target="out1" onblur="procesoInputs()"><br>
+        <label for="apellido">Apellido:</label><br>
+        <input type="text" id="apellido" name="apellido" maxlength="20" class="input-plain" data-target="out2" onblur="procesoInputs()"><br>
+        <label for="email">E-mail: (requerido)</label><br>
+        <input type="email" id="email" name="email" required class="input-plain" data-target="out3" onblur="procesoInputs()"><br>
+        <label for="telefono">Teléfono:</label><br>
+        <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono" onclick="this.value='';" class="input-plain" data-target="out4" onblur="procesoInputs()"><br>
+        <label for="edad">Edad:</label><br>
+        <input type="number" id="edad" name="edad" min="16" max="120" class="input-plain" data-target="out5" onblur="procesoInputs()"><br>
+        <label for="direccion">Dirección:</label><br>
+        <textarea name="direccion" id="direccion" rows="10" cols="20" class="input-plain" data-target="out6" onblur="procesoInputs()"></textarea><br>
+        <label for="inputProvincia">Provincia:</label><br>
+        <input list="datalistProvincia" name="provincia" id="inputProvincia" class="input-plain" data-target="out7" onblur="procesoInputs()">
+            <datalist id="datalistProvincia">
+            <option value="Antartida">
+            <option value="Buenos Aires">
+            <option value="Catamarca">
+            <option value="Chaco">
+            <option value="Chubut">
+            <option value="Ciudad Autónoma de Buenos Aires">
+            <option value="Córdoba">
+            <option value="Corrientes">
+            <option value="Entre Ríos">
+            <option value="Formosa">
+            <option value="Jujuy">
+            <option value="La Pampa">
+            <option value="La Rioja">
+            <option value="Mendoza">
+            <option value="Misiones">
+            <option value="Neuquén">
+            <option value="Salta">
+            <option value="San Juan">
+            <option value="San Luis">
+            <option value="Santa Cruz">
+            <option value="Santa Fe">
+            <option value="Santiago del Estero">
+            <option value="Río Negro">
+            <option value="Tierra del Fuego">
+            <option value="Tucumán">
+            </datalist><br>
+        <label for="cp">Código Postal:</label><br>
+        <input type="text" id="cp" name="cp" pattern="[A-Z]{1}[0-9]{4}[A-Z]{3}" class="input-plain" data-target="out8" onblur="procesoInputs()"><br>
+            <fieldset>
+            <legend><h5>Método preferido de contacto</h5></legend>
+            <input type="radio" id="correo_e" name="contactopref" value="Correo Electrónico" checked data-output="out_correo_e" onclick="procesoRadio()">
+            <label for="correo_e">Correo Electrónico</label>
+            <input type="radio" id="correo_p" name="contactopref" value="Correo Postal" data-output="out_correo_p" onclick="procesoRadio()">
+            <label for="correo_p">Correo Postal</label>
+            <input type="radio" id="telef" name="contactopref" value="Teléfono" data-output="out_telef" onclick="procesoRadio()">
+            <label for="telef">Teléfono</label>
+            </fieldset>
+            <fieldset>
+            <legend><h5>Tipo de suscripción</h5></legend>
+            <input type="checkbox" id="noticias" name="suscripcion[]" value="Noticias" data-output="out_noticias" onclick="procesoCheckbox()">
+            <label for="noticias"> Noticias</label>
+            <input type="checkbox" id="promociones" name="suscripcion[]" value="Promociones" data-output="out_promociones" onclick="procesoCheckbox()">
+            <label for="promociones"> Promociones</label>
+            <input type="checkbox" id="alertas" name="suscripcion[]" value="Alertas" checked data-output="out_alertas" onclick="procesoCheckbox()">
+            <label for="alertas"> Alertas</label>
+            <input type="checkbox" id="eventos" name="suscripcion[]" value="Eventos" data-output="out_eventos" onclick="processCheckbox()">
+            <label for="eventos"> Eventos</label><br>
+            </fieldset>
+        <input type="submit" value="Cargar"><br>
+    </form>
+        <table>
+        <thead>
+        <tr>
+            <th>Campo</th>
+            <th>Valor</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Nombre</td>
+            <td id="out1"></td>
+        </tr>
+        <tr>
+            <td>Apellido</td>
+            <td id="out2"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td id="out3"></td>
+        </tr>
+        <tr>
+            <td>Teléfono</td>
+            <td id="out4"></td>
+        </tr>
+        <tr>
+            <td>Edad</td>
+            <td id="out5"></td>
+        </tr>
+        <tr>
+            <td>Dirección</td>
+            <td id="out6"></td>
+        </tr>
+        <tr>
+            <td>Provincia</td>
+            <td id="out7"></td>
+        </tr>
+        <tr>
+            <td>Código Postal</td>
+            <td id="out8"></td>
+        </tr>
+        <tr>
+            <td>Correo Electrónico</td>
+            <td id="out_correo_e"></td>
+        </tr>
+        <tr>
+            <td>Correo Postal</td>
+            <td id="out_correo_p"></td>
+        </tr>
+        <tr>
+            <td>Teléfono</td>
+            <td id="out_telef"></td>
+        </tr>
+        <tr>
+            <td>Noticias</td>
+            <td id="out_noticias"></td>
+        </tr>
+        <tr>
+            <td>Promociones</td>
+            <td id="out_promociones"></td>
+        </tr>
+        <tr>
+            <td>Alertas</td>
+            <td id="out_alertas"></td>
+        </tr>
+        <tr>
+            <td>Eventos</td>
+            <td id="out_eventos"></td>
+        </tr>
+        </tbody>
+        </table>
+    <script src="script.js"></script>
+    <footer id="piepagina">
+        <p>&copy; Amelong Raúl Francisco - Todos los derechos y algunos izquierdos reservados</p>
+        <address>
+            <p>
+            CURZAS<br>
+            Monseñor Esandi y Ayacucho s/n<br>
+            CP 8500 - Viedma<br>
+            Universidad del Comahue <br>
+            </p>
+        </address>
+        <a href="#top" class="to-top-button">
+        <img src="img/Flecha.png" alt="Ir Arriba">
+        </a>
+    </footer>
+</body>
+</html>

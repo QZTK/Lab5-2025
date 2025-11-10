@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    width: 80%;
+    color: rgb(8, 116, 98);
+    margin-top: 40px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 70px;
+    padding: 10px;
+    text-align: center;
+}
+
+body {
+    background-color: #333;
+    color: #bbb;
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    padding-top: 15px;
+}
+
+h2 {
+    font-size: 1.8em;
+    padding-top: 25px;
+}
+
+h3 {
+    font-size: 1.5em;
+    padding-top: 5px;
+}
+
+h4 {
+    font-size: 1.4em;
+    font-weight: bold;
+    padding-top: 25px;
+}
+
+nav {
+    width: 40%;
+    float: right;
+    padding: 5px;
+}
+
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+  }
+
+figcaption {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+
+footer {
+    clear: both;
+    width: 75%;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: rgb(34, 33, 33);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    clear: both;
+}
+
+.inicio {
+    font-weight: bold;
+}
+
+#biografia {
+    font-size: 1.2em;
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 35px;
+}
+
+.texto {
+    font-size: 1.2em;
+    padding-top: 25px;
+    padding-bottom: 35px;
+}
+
+fieldset {
+    font-size: 1.2em;
+    width: 600px;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-bottom: 25px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+form {
+    font-size: 1.2em;
+    padding-top: 15px;
+    padding-bottom: 35px;
+    margin-left: 5%;
+}
+
+table {
+    font-size: 1.2em;
+    width: 300px;
+    padding-top: 5px;
+    padding-bottom: 35px;
+    margin-left: 5%;
+    margin-bottom: 25px;
+}
+
+.sticky {
+    z-index: 500;
+    position: sticky;
+    top: 0;
+}
+
+.giro {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    transition: transform 2s ease;
+    box-shadow: 0 4px 8px rgba(70, 68, 68, 0.2);
+    flex-shrink: 0;
+    transform: rotateY(360deg);
+    animation-iteration-count: 1;
+    position: absolute; 
+    top: 5px;
+    right: 5px;
+
+}
+.to-top-button {
+    position:relative ;
+    bottom: 50px;
+    float: right;
+    z-index: 1000;
+}
+
+.to-top-button img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: opacity 0.3s;
+}
+
+.to-top-button img:hover {
+    opacity: 0.8;
+}
+
+.flip {
+  padding: 10px;
+  text-align: center;
+  background-color: rgb(96, 97, 165, 0.5);
+  color: white;
+  border: solid 1px rgb(175, 166, 216);
+  margin: auto;
+  cursor:pointer;
+}
+
+#biografia {
+  display: none;
+}
